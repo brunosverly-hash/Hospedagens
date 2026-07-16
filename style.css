@@ -1,0 +1,178 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: #141047;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    grid-auto-rows: minmax(100px, auto);
+}
+
+.logo img {
+    height: 60px;
+}
+
+h1 {
+    color: burlywood;
+}
+
+body {
+    background-color: #BFCBC2;
+}
+
+.hotelMajestic h3 {
+    text-align: center;
+}
+
+.piscinaDoHotel h3 {
+    text-align: center;
+}
+
+.academiaDoHotel h3 {
+    text-align: center;
+}
+
+.casaMajestic h3 {
+    text-align: center;
+}
+
+.areaGourmetDaCasa h3 {
+    text-align: center;
+}
+
+.piscinaDaCasa h3 {
+    text-align: center;
+}
+
+.chaleMajestic h3 {
+    text-align: center;
+}
+
+.saunaDoChale h3 {
+    text-align: center;
+}
+
+.ofuroDoChale h3 {
+    text-align: center;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    grid-auto-rows: minmax(100px, auto);
+}
+
+.hotelMajestic img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow:
+        0px 4px 12px rgba(0, 0, 0, .15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px;
+    margin: 10px;
+    border: 6px solid #141047;
+}
+
+.piscinaDoHotel img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow:
+        0px 4px 12px rgba(0, 0, 0, .15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px;
+    margin: 10px;
+    border: 6px solid #141047;
+}
+
+.academiaDoHotel img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow:
+        0px 4px 12px rgba(0, 0, 0, .15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px;
+    margin: 10px;
+    border: 6px solid #141047;
+}
+
+.casaMajestic img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow:
+        0px 4px 12px rgba(0, 0, 0, .15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px;
+    margin: 10px;
+    border: 6px solid #141047;
+}
+
+.areaGourmetDaCasa img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow:
+        0px 4px 12px rgba(0, 0, 0, .15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px;
+    margin: 10px;
+    border: 6px solid #141047;
+}
+
+.piscinaDaCasa img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow:
+        0px 4px 12px rgba(0, 0, 0, .15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px;
+    margin: 10px;
+    border: 6px solid #141047;
+}
+
+.chaleMajestic img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow:
+        0px 4px 12px rgba(0, 0, 0, .15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px;
+    margin: 10px;
+    border: 6px solid #141047;
+}
+
+footer {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: #141047;
+    text-align: center;
+    color: burlywood;
+}
